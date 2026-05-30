@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+	xmlns:cim="http://iec.ch/TC57/2010/CIM-schema-cim15#"
+	xmlns:ftn="http://www.ftnydro.com/CIM15/2010/extension#">
+    <cim:TopologicalNode rdf:ID="TN_1001">
+        <cim:IdentifiedObject.mRID>TN_1001</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>Busbar_110kV_TN1</cim:IdentifiedObject.name>
+        <cim:IdentifiedObject.aliasName>TN_BB1</cim:IdentifiedObject.aliasName>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="TN_1002">
+        <cim:IdentifiedObject.mRID>TN_1002</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>Junction_10kV_A1</cim:IdentifiedObject.name>
+        <cim:IdentifiedObject.aliasName>LOC1001</cim:IdentifiedObject.aliasName>
+    </cim:TopologicalNode>
+    <cim:TopologicalNode rdf:ID="TN_1003">
+        <cim:IdentifiedObject.mRID>TN_1003</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>Busbar_20kV_TN3</cim:IdentifiedObject.name>
+        <cim:IdentifiedObject.aliasName>TN_BB3</cim:IdentifiedObject.aliasName>
+    </cim:TopologicalNode>
+    <cim:EquipmentContainer rdf:ID="EC_1001">
+        <cim:IdentifiedObject.mRID>EC_1001</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>Substation_NoviSad</cim:IdentifiedObject.name>
+        <cim:IdentifiedObject.aliasName>SUB_NS</cim:IdentifiedObject.aliasName>
+    </cim:EquipmentContainer>
+    <cim:EquipmentContainer rdf:ID="EC_1002">
+        <cim:IdentifiedObject.mRID>EC_1002</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>Feeder_110kV_A1</cim:IdentifiedObject.name>
+        <cim:IdentifiedObject.aliasName>FEED_A1</cim:IdentifiedObject.aliasName>
+    </cim:EquipmentContainer>
+    <cim:ConnectivityNode rdf:ID="CN_1001">
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#EC_1001"/>
+        <cim:ConnectivityNode.TopologicalNode rdf:resource="#TN_1001"/>
+        <cim:IdentifiedObject.mRID>CN_1001</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>Busbar_110kV_CN1</cim:IdentifiedObject.name>
+        <cim:IdentifiedObject.aliasName>BB_CN1</cim:IdentifiedObject.aliasName>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="CN_1002">
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#EC_1001"/>
+        <cim:ConnectivityNode.TopologicalNode rdf:resource="#TN_1002"/>
+        <cim:IdentifiedObject.mRID>CN_1002</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>Busbar_110kV_CN2</cim:IdentifiedObject.name>
+        <cim:IdentifiedObject.aliasName>BB_CN2</cim:IdentifiedObject.aliasName>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="CN_1003">
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#EC_1002"/>
+        <cim:ConnectivityNode.TopologicalNode rdf:resource="#TN_1003"/>
+        <cim:IdentifiedObject.aliasName>Feeder_20kV_CN1</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>CN_1003</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>FEED_CN1</cim:IdentifiedObject.name>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="CN_1004">
+            <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#EC_1002"/>
+            <cim:ConnectivityNode.TopologicalNode rdf:resource="#TN_1001"/>
+            <cim:IdentifiedObject.aliasName>FEED_CN2</cim:IdentifiedObject.aliasName>
+            <cim:IdentifiedObject.mRID>CN_1004</cim:IdentifiedObject.mRID>
+            <cim:IdentifiedObject.name>Feeder_30kV_CN2</cim:IdentifiedObject.name>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="CN_1005">
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#EC_1001"/>
+        <cim:ConnectivityNode.TopologicalNode rdf:resource="#TN_1002"/>
+        <cim:IdentifiedObject.mRID>CN_1005</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>Busbar_10kV_CN2</cim:IdentifiedObject.name>
+        <cim:IdentifiedObject.aliasName>Junction_CN2</cim:IdentifiedObject.aliasName>
+    </cim:ConnectivityNode>
+    <cim:ConnectivityNode rdf:ID="CN_1006">
+        <cim:ConnectivityNode.ConnectivityNodeContainer rdf:resource="#EC_1002"/>
+        <cim:ConnectivityNode.TopologicalNode rdf:resource="#TN_1003"/>
+        <cim:IdentifiedObject.mRID>CN_1006</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>Feeder_20kV_CN2</cim:IdentifiedObject.name>
+        <cim:IdentifiedObject.aliasName>FEED20_CN2</cim:IdentifiedObject.aliasName>
+    </cim:ConnectivityNode>
+    <cim:Switch rdf:ID="SW_2001">
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.ratedCurrent>630</cim:Switch.ratedCurrent>
+        <cim:Switch.retained>true</cim:Switch.retained>
+        <cim:Switch.switchOnCount>15</cim:Switch.switchOnCount>
+        <cim:Switch.switchOnDate>2022-01-15</cim:Switch.switchOnDate>
+        <cim:Equipment.aggregate>false</cim:Equipment.aggregate>
+        <cim:Equipment.EquipmentContainer rdf:resource="#EC_1001"/>
+        <cim:Equipment.normallyInService>true</cim:Equipment.normallyInService>
+        <cim:IdentifiedObject.aliasName>SW_A</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>SW_2001</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>Switch_110kV_A</cim:IdentifiedObject.name>
+    </cim:Switch>
+    <cim:Switch rdf:ID="SW_2002">
+        <cim:Switch.normalOpen>true</cim:Switch.normalOpen>
+        <cim:Switch.ratedCurrent>1250</cim:Switch.ratedCurrent>
+        <cim:Switch.retained>false</cim:Switch.retained>
+        <cim:Switch.switchOnCount>7</cim:Switch.switchOnCount>
+        <cim:Switch.switchOnDate>2021-11-03</cim:Switch.switchOnDate>
+        <cim:Equipment.aggregate>true</cim:Equipment.aggregate>
+        <cim:Equipment.EquipmentContainer rdf:resource="#EC_1002"/>
+        <cim:Equipment.normallyInService>false</cim:Equipment.normallyInService>
+        <cim:IdentifiedObject.aliasName>SW_B</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>SW_2002</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>Switch_35kV_B</cim:IdentifiedObject.name>
+    </cim:Switch>
+    <cim:Switch rdf:ID="SW_2003">
+        <cim:Switch.normalOpen>false</cim:Switch.normalOpen>
+        <cim:Switch.ratedCurrent>800</cim:Switch.ratedCurrent>
+        <cim:Switch.retained>true</cim:Switch.retained>
+        <cim:Switch.switchOnCount>22</cim:Switch.switchOnCount>
+        <cim:Switch.switchOnDate>2023-05-20</cim:Switch.switchOnDate>
+        <cim:Equipment.aggregate>false</cim:Equipment.aggregate>
+        <cim:Equipment.EquipmentContainer rdf:resource="#EC_1001"/>
+        <cim:Equipment.normallyInService>true</cim:Equipment.normallyInService>
+        <cim:IdentifiedObject.aliasName>SW_C</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>SW_2003</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>Switch_110kV_C</cim:IdentifiedObject.name>
+    </cim:Switch>
+    <cim:Switch rdf:ID="SW_2004">
+        <cim:Switch.normalOpen>true</cim:Switch.normalOpen>
+        <cim:Switch.ratedCurrent>400</cim:Switch.ratedCurrent>
+        <cim:Switch.retained>false</cim:Switch.retained>
+        <cim:Switch.switchOnCount>3</cim:Switch.switchOnCount>
+        <cim:Switch.switchOnDate>2024-02-10</cim:Switch.switchOnDate>
+        <cim:Equipment.aggregate>true</cim:Equipment.aggregate>
+        <cim:Equipment.EquipmentContainer rdf:resource="#EC_1002"/>
+        <cim:Equipment.normallyInService>true</cim:Equipment.normallyInService>
+        <cim:IdentifiedObject.aliasName>SW_D</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>SW_2004</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>Switch_35kV_D</cim:IdentifiedObject.name>
+    </cim:Switch>
+    <cim:Terminal rdf:ID="T2201">
+        <cim:Terminal.ConductingEquipment rdf:resource="#SW_2001"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#CN_1001"/>
+        <cim:IdentifiedObject.aliasName>Terminal_1</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>T2201</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>Terminal_1</cim:IdentifiedObject.name>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="T2202">
+        <cim:Terminal.ConductingEquipment rdf:resource="#SW_2001"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#CN_1001"/>
+        <cim:IdentifiedObject.aliasName>Terminal_2</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>T2202</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>Terminal_2</cim:IdentifiedObject.name>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="T2203">
+        <cim:Terminal.ConductingEquipment rdf:resource="#SW_2002"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#CN_1002"/>
+        <cim:IdentifiedObject.aliasName>Terminal_3</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>T2203</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>Terminal_3</cim:IdentifiedObject.name>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="T2204">
+        <cim:Terminal.ConductingEquipment rdf:resource="#SW_2002"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#CN_1002"/>
+        <cim:IdentifiedObject.aliasName>Terminal_4</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>T2204</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>Terminal_4</cim:IdentifiedObject.name>
+    </cim:Terminal>
+        <cim:Terminal rdf:ID="T2205">
+        <cim:Terminal.ConductingEquipment rdf:resource="#SW_2003"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#CN_1003"/>
+        <cim:IdentifiedObject.aliasName>Terminal_5</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>T2205</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>Terminal_5</cim:IdentifiedObject.name>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="T2206">
+        <cim:Terminal.ConductingEquipment rdf:resource="#SW_2003"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#CN_1004"/>
+        <cim:IdentifiedObject.aliasName>Terminal_6</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>T2206</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>Terminal_6</cim:IdentifiedObject.name>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="T2207">
+        <cim:Terminal.ConductingEquipment rdf:resource="#SW_2004"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#CN_1005"/>
+        <cim:IdentifiedObject.aliasName>Terminal_7</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>T2207</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>Terminal_7</cim:IdentifiedObject.name>
+    </cim:Terminal>
+    <cim:Terminal rdf:ID="T2208">
+        <cim:Terminal.ConductingEquipment rdf:resource="#SW_2004"/>
+        <cim:Terminal.ConnectivityNode rdf:resource="#CN_1006"/>
+        <cim:IdentifiedObject.aliasName>Terminal_8</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>T2208</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>Terminal_8</cim:IdentifiedObject.name>
+    </cim:Terminal>
+    <cim:Measurement rdf:ID="M1">
+        <cim:Measurement.PowerSystemResource rdf:resource="#SW_2001"/>
+        <cim:Measurement.Terminal rdf:resource="#T2201"/>
+        <cim:IdentifiedObject.aliasName>Voltage_Meas</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>M1</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>Voltage Measurement on T1</cim:IdentifiedObject.name>
+    </cim:Measurement>
+    <cim:Measurement rdf:ID="M2">
+        <cim:Measurement.PowerSystemResource rdf:resource="#SW_2002"/>
+        <cim:Measurement.Terminal rdf:resource="#T2203"/>
+        <cim:IdentifiedObject.aliasName>Current_Meas</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>M2</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>Current Measurement on T3</cim:IdentifiedObject.name>
+    </cim:Measurement>
+    <cim:Measurement rdf:ID="M3">
+        <cim:Measurement.PowerSystemResource rdf:resource="#SW_2003"/>
+        <cim:Measurement.Terminal rdf:resource="#T2205"/>
+        <cim:IdentifiedObject.aliasName>Power_Meas</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>M3</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>Power Measurement on T5</cim:IdentifiedObject.name>
+    </cim:Measurement>
+    <cim:Measurement rdf:ID="M4">
+        <cim:Measurement.PowerSystemResource rdf:resource="#SW_2004"/>
+        <cim:Measurement.Terminal rdf:resource="#T2207"/>
+        <cim:IdentifiedObject.aliasName>Frequency_Meas</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>M4</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>Frequency Measurement on T7</cim:IdentifiedObject.name>
+    </cim:Measurement>
+        <cim:Measurement rdf:ID="M5">
+        <cim:Measurement.PowerSystemResource rdf:resource="#SW_2001"/>
+        <cim:Measurement.Terminal rdf:resource="#T2202"/>
+        <cim:IdentifiedObject.aliasName>Current_Meas</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>M5</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>Current Measurement on T2</cim:IdentifiedObject.name>
+    </cim:Measurement>
+    <cim:Measurement rdf:ID="M6">
+        <cim:Measurement.PowerSystemResource rdf:resource="#SW_2002"/>
+        <cim:Measurement.Terminal rdf:resource="#T2204"/>
+        <cim:IdentifiedObject.aliasName>Voltage_Meas</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>M6</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>Voltage Measurement on T4</cim:IdentifiedObject.name>
+    </cim:Measurement>
+    <cim:Measurement rdf:ID="M7">
+        <cim:Measurement.PowerSystemResource rdf:resource="#SW_2003"/>
+        <cim:Measurement.Terminal rdf:resource="#T2206"/>
+        <cim:IdentifiedObject.aliasName>Power_Meas</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>M7</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>Power Measurement on T6</cim:IdentifiedObject.name>
+    </cim:Measurement>
+    <cim:Measurement rdf:ID="M8">
+        <cim:Measurement.PowerSystemResource rdf:resource="#SW_2004"/>
+        <cim:Measurement.Terminal rdf:resource="#T2208"/>
+        <cim:IdentifiedObject.aliasName>Power_Meas</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>M8</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>Power Measurement on T8</cim:IdentifiedObject.name>
+    </cim:Measurement>
+    <cim:Measurement rdf:ID="M9">
+        <cim:Measurement.PowerSystemResource rdf:resource="#EC_1001"/>
+        <cim:IdentifiedObject.aliasName>TotalLoad_Meas</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>M9</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>Total Load Measurement in EC_1001</cim:IdentifiedObject.name>
+    </cim:Measurement>
+    <cim:Measurement rdf:ID="M10">
+        <cim:Measurement.PowerSystemResource rdf:resource="#EC_1002"/>
+        <cim:IdentifiedObject.aliasName>AvgVoltage_Meas</cim:IdentifiedObject.aliasName>
+        <cim:IdentifiedObject.mRID>M10</cim:IdentifiedObject.mRID>
+        <cim:IdentifiedObject.name>Average Voltage Measurement in EC_1002</cim:IdentifiedObject.name>
+    </cim:Measurement>
+</rdf:RDF>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- CIM Project xml -->
+<cim_project>
+	<name>Project93CIM</name>
+	<profile_source>Profile_93.legacy-rdfs</profile_source>
+	<document>
+		<source_name>modelLabs_Project93_Example.xml</source_name>
+	</document>
+</cim_project>
